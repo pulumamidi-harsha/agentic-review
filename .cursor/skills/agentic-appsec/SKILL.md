@@ -104,7 +104,9 @@ cd <app-root> && curl -fsSL https://raw.githubusercontent.com/pulumamidi-harsha/
 
 Then `run-qg`. Restart the IDE after first install. Do not invent alternate install paths.
 
-Out of scope for local run: coverage (CI when lcov exists), AI verdict, DAST.
+Coverage on new code works locally too: it reads an existing lcov/Cobertura/JaCoCo/Go report for the lines you changed. To run the repo's tests first, call `run_quality_gate` with `coverage: "auto"` (only if the report is missing or stale) or `coverage: "run"`. Default is read-only. Dependencies must already be installed.
+
+Out of scope for local run: AI verdict, DAST.
 
 ## DAST
 
